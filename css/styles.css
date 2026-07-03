@@ -96,7 +96,9 @@ nav a:hover {
   flex-direction: column;
 }
 footer {
-  text-align: right;
+  text-align: center;
+  display: flex;
+  color: darkmagenta;
 }
 #about {
   background-image: url(../images/kkkhfrhythg.png);
@@ -113,6 +115,29 @@ footer {
 }
 body {
   background-color: rgb(158, 194, 28);
+}
+#contact h2 {
+  text-align: center;
+}
+.contact-wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  padding: 1.2rem;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+.contact-form input,
+.contact-form textarea {
+  padding: 0.8rem 1rem;
+  border: 1px solid rgb(233, 225, 225);
+  border-radius: 10px;
+  margin-left: 20px;
 }
 .spinner {
   border: 5px solid #333;
